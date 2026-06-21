@@ -1,0 +1,16 @@
+- Why is ts important to learn?
+
+- What is TS?
+- js
+  - var, let, const ✅
+  - functions ✅
+- ts file ✅
+- types of variables ✅
+- | ✅
+- type ✅
+- infer ✅
+- function
+  - parameters ✅
+  - return types ✅
+- unknown
+- any
